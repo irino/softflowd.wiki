@@ -1,4 +1,13 @@
 Welcome to the softflowd wiki!
+## Softflowd 1.0.0
+This release contains some new features.
+
+Details
+This release contains the following new features:
+Add support sending packet capture data using PSAMP format,
+Add function for sending to multiple destination with/without load-balance.
+Add function for injecting to ntopng directly.
+
 ## Softflowd 0.9.9
 This release contains a number of bug fixes and some new features. It also welcomes Hitoshi Irino as a developer.
 
